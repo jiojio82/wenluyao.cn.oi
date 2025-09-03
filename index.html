@@ -1,0 +1,1036 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professioneller Chinesischunterricht - Entdecken Sie den Charme der chinesischen Sprache</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #e4edf5 100%);
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header-Stil */
+        header {
+            background: linear-gradient(to right, #1a3a6c, #2c5282);
+            color: white;
+            padding: 20px 0;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-icon {
+            font-size: 2.5rem;
+            margin-right: 15px;
+            color: #63b3ed;
+        }
+
+        .logo-text {
+            font-size: 1.8rem;
+            font-weight: 700;
+        }
+
+        .logo-text span {
+            color: #63b3ed;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 30px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            padding: 8px 12px;
+            border-radius: 4px;
+        }
+
+        nav ul li a:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        /* Hero-Bereich */
+        .hero {
+            background: url('https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80') no-repeat center center/cover;
+            height: 500px;
+            display: flex;
+            align-items: center;
+            position: relative;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(26, 58, 108, 0.7);
+        }
+
+        .hero-content {
+            position: relative;
+            color: white;
+            max-width: 650px;
+            padding: 0 20px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #4299e1;
+            color: white;
+            padding: 14px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            border: 2px solid #4299e1;
+        }
+
+        .btn-outline {
+            background: transparent;
+            margin-left: 15px;
+        }
+
+        .btn:hover {
+            background: transparent;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn-outline:hover {
+            background: #4299e1;
+        }
+
+        /* Lehrerfoto-Stil */
+        .teacher-photo {
+            width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+            transition: transform 0.3s ease;
+            object-fit: cover;
+        }
+
+        .teacher-photo:hover {
+            transform: scale(1.03);
+        }
+
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .photo-caption {
+            text-align: center;
+            color: #4a5568;
+            font-size: 0.9rem;
+            margin-top: 10px;
+        }
+
+        .about-teacher {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            margin: 50px 0;
+        }
+
+        .about-text {
+            flex: 1;
+        }
+
+        .about-photo {
+            flex: 1;
+            max-width: 400px;
+        }
+
+        .teaching-showcase {
+            background: #f7fafc;
+            padding: 80px 0;
+        }
+
+        /* Service-Bereich */
+        .services {
+            padding: 100px 0;
+            background: white;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: #1a3a6c;
+            margin-bottom: 15px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title h2::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: #4299e1;
+            border-radius: 2px;
+        }
+
+        .section-title p {
+            color: #718096;
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 20px auto 0;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            transition: all 0.4s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+        }
+
+        .service-img {
+            height: 220px;
+            overflow: hidden;
+        }
+
+        .service-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .service-card:hover .service-img img {
+            transform: scale(1.05);
+        }
+
+        .service-content {
+            padding: 25px;
+        }
+
+        .service-content h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #1a3a6c;
+        }
+
+        .service-content p {
+            color: #4a5568;
+            margin-bottom: 20px;
+        }
+
+        /* Unterrichtsmerkmale */
+        .features {
+            padding: 100px 0;
+            background: #f7fafc;
+        }
+
+        .features-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-item {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+        }
+
+        .feature-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            color: #4299e1;
+            margin-bottom: 20px;
+        }
+
+        .feature-item h3 {
+            font-size: 1.3rem;
+            margin-bottom: 15px;
+            color: #1a3a6c;
+        }
+
+        .feature-item p {
+            color: #4a5568;
+        }
+
+        /* Zielgruppe */
+        .audience {
+            padding: 100px 0;
+            background: white;
+        }
+
+        .audience-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .audience-card {
+            background: #f7fafc;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .audience-card:hover {
+            background: #ebf8ff;
+            transform: translateY(-5px);
+        }
+
+        .audience-icon {
+            font-size: 2rem;
+            color: #4299e1;
+            margin-bottom: 15px;
+        }
+
+        .audience-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            color: #1a3a6c;
+        }
+
+        /* Unterrichtsmethoden */
+        .teaching-methods {
+            padding: 100px 0;
+            background: #f0f9ff;
+        }
+
+        /* Kontakt */
+        .contact {
+            padding: 100px 0;
+            background: #f7fafc;
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+        }
+
+        .contact-info {
+            background: linear-gradient(135deg, #1a3a6c 0%, #2c5282 100%);
+            color: white;
+            border-radius: 12px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            position: relative;
+        }
+
+        .contact-info h3 {
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .contact-info h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 60px;
+            height: 3px;
+            background: #63b3ed;
+        }
+
+        .contact-item {
+            display: flex;
+            margin-bottom: 25px;
+        }
+
+        .contact-icon {
+            font-size: 1.5rem;
+            color: #63b3ed;
+            margin-right: 15px;
+            min-width: 30px;
+        }
+
+        .contact-details p {
+            margin: 5px 0;
+            opacity: 0.9;
+        }
+
+        .social-links {
+            display: flex;
+            margin-top: 30px;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 45px;
+            height: 45px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            margin-right: 15px;
+            color: white;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background: #63b3ed;
+            transform: translateY(-5px);
+        }
+
+        .contact-form {
+            background: white;
+            border-radius: 12px;
+            padding: 40px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: #1a3a6c;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 14px;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            border-color: #4299e1;
+            box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.2);
+            outline: none;
+        }
+
+        .form-group textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .submit-btn {
+            background: #4299e1;
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .submit-btn:hover {
+            background: #3182ce;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Footer */
+        footer {
+            background: #1a202c;
+            color: #a0aec0;
+            padding: 50px 0 20px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: white;
+            margin-bottom: 20px;
+        }
+
+        .footer-logo span {
+            color: #63b3ed;
+        }
+
+        .footer-about p {
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+
+        .footer-links h4,
+        .footer-newsletter h4 {
+            color: white;
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-links h4::after,
+        .footer-newsletter h4::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 3px;
+            background: #63b3ed;
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links ul li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links ul li a {
+            color: #a0aec0;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .footer-links ul li a:hover {
+            color: #63b3ed;
+            padding-left: 5px;
+        }
+
+        .newsletter-form {
+            display: flex;
+            margin-top: 20px;
+        }
+
+        .newsletter-form input {
+            flex: 1;
+            padding: 12px 15px;
+            border: none;
+            border-radius: 4px 0 0 4px;
+            font-size: 1rem;
+        }
+
+        .newsletter-form button {
+            background: #4299e1;
+            color: white;
+            border: none;
+            padding: 0 20px;
+            border-radius: 0 4px 4px 0;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .newsletter-form button:hover {
+            background: #3182ce;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #2d3748;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+            }
+
+            nav ul {
+                margin-top: 20px;
+            }
+
+            nav ul li {
+                margin: 0 10px;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero p {
+                font-size: 1.1rem;
+            }
+
+            .btn {
+                display: block;
+                margin-bottom: 15px;
+                width: 100%;
+            }
+
+            .btn-outline {
+                margin-left: 0;
+            }
+
+            .about-teacher {
+                flex-direction: column;
+            }
+            .about-photo {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header-Navigation -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-language"></i>
+                </div>
+                <div class="logo-text">Chinesisch<span>Welt</span></div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#features">Unterrichtsmerkmale</a></li>
+                    <li><a href="#services">Kursangebote</a></li>
+                    <li><a href="#audience">Zielgruppe</a></li>
+                    <li><a href="#contact">Kontakt & Probestunde</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero-Bereich - Lehrerfoto Position 1 -->
+    <section class="hero">
+        <div class="container hero-content">
+            <!-- Rechts Lehrerfoto hinzufügen -->
+
+            <h1>Finde dich in der Leidenschaft für Chinesisch wieder!</h1>
+            <p>Professioneller Chinesischunterricht für Ausländer, maßgeschneiderte Kurse, entdecken Sie den kulturellen Charme hinter der Sprache</p>
+            <div>
+                <a href="#contact" class="btn">Jetzt Probestunde vereinbaren</a>
+                <a href="#services" class="btn btn-outline">Kursübersicht</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Neue Lehrer-Vorstellungssektion - Lehrerfoto Position 2 -->
+    <section class="services" style="background: #f7fafc;">
+        <div class="container">
+            <div class="section-title">
+                <h2>Über die Lehrerin</h2>
+                <p>Erfahrene professionelle Chinesischlehrerin für Ausländer mit langjähriger Unterrichtserfahrung</p>
+            </div>
+
+            <div class="about-teacher">
+                <div class="about-text">
+                    <h3 style="color: #1a3a6c; margin-bottom: 20px;">Hallo, ich bin Wen Luyao</h3>
+                    <p style="margin-bottom: 15px;">Mit siebzehn Jahren Erfahrung im Unterrichten von Chinesisch als Fremdsprache, Absolventin der Dalian Foreign Studies University.</p>
+                    <p style="margin-bottom: 15px;">Ich konzentriere mich darauf, deutschsprachigen Lernenden zu helfen, Schwierigkeiten beim Chinesischlernen zu überwinden und das Lernen der chinesischen Sprache leicht und unterhaltsam zu gestalten.</p>
+                    <p>Meine Unterrichtsphilosophie: Sprache ist nicht nur ein Kommunikationswerkzeug, sondern auch ein Kulturträger.</p>
+                </div>
+                <div class="about-photo">
+                    <!-- 【Bitte fügen Sie hier Ihr Porträt- oder Unterrichtsfoto ein】 -->
+                    <!-- Ersetzen Sie den src des img-Tags durch Ihr Foto -->
+                    <img src="zhaopian1.jpg" alt="Chinesischlehrerin Wen Luyao" class="teacher-photo" style="height: 500px;">
+                    <p class="photo-caption">Lehrerin Wen Luyao</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Neue Unterrichtspräsentationssektion - Mehrere Unterrichtsfotos hinzufügen -->
+    <section class="teaching-showcase">
+        <div class="container">
+            <div class="section-title">
+                <h2>Unterrichtsatmosphäre</h2>
+                <p>Echte Unterrichtsaufzeichnungen, zeigen lebendigen und interessanten Chinesischunterricht</p>
+            </div>
+
+            <div class="photo-grid">
+                <!-- 【Bitte fügen Sie hier Ihr Unterrichtsfoto 1 ein】 -->
+                <div>
+                    <img src="zhaopian3.jpg" alt="Unterrichtsszene 1" class="teacher-photo" style="height: 300px;">
+                    <p class="photo-caption">Einzelunterricht</p>
+                </div>
+
+                <!-- 【Bitte fügen Sie hier Ihr Unterrichtsfoto 2 ein】 -->
+                <div>
+                    <img src="zhaopian2.jpg" alt="Unterrichtsszene 2" class="teacher-photo" style="height: 300px;">
+                    <p class="photo-caption">Interaktiver Unterrichtsmoment</p>
+                </div>
+
+                <!-- 【Bitte fügen Sie hier Ihr Unterrichtsfoto 3 ein】 -->
+                <div>
+                    <img src="zhaopian4.jpg" alt="Unterrichtsszene 3" class="teacher-photo" style="height: 300px;">
+                    <p class="photo-caption">Präsentation der Lernergebnisse</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Unterrichtsmerkmale -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-title">
+                <h2>Unterrichtsmerkmale</h2>
+                <p>Jahrelange Unterrichtserfahrung, bietet Ihnen das professionellste Chinesischlernerlebnis</p>
+            </div>
+
+            <div class="features-container">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-volume-up"></i>
+                    </div>
+                    <h3>Standard-Mandarin</h3>
+                    <p>Klar und standardisierte Aussprache, hilft Ihnen, authentische chinesische Aussprache zu meistern und häufige Aussprachefehler zu vermeiden.</p>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>Individueller Unterricht</h3>
+                    <p>Vertraut mit den häufigen Schwierigkeiten deutschsprachiger Lernender, gestaltet Lehrinhalte und -methoden gezielt.</p>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-smile"></i>
+                    </div>
+                    <h3>Unterhaltsames Lernen</h3>
+                    <p>Lebendiger und interessanter Unterricht, kombiniert mit kulturellen Elementen, macht das Chinesischlernen zum Vergnügen.</p>
+                </div>
+
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Praktische Kommunikation</h3>
+                    <p>Fokus auf die Entwicklung praktischer Kommunikationsfähigkeiten, anwendungsorientiert, schnelle Verbesserung der Alltagskommunikation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kursangebote -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Kursangebote</h2>
+                <p>Umfassende Kurse für alle Ihre Chinesischlernbedürfnisse</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1546410531-bb4caa6b424d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Grundkurs Chinesisch">
+                    </div>
+                    <div class="service-content">
+                        <h3>Grundkurs Chinesisch</h3>
+                        <p>Beginnt mit Pinyin, Grundwortschatz und Alltagsgesprächen, schafft eine solide Grundlage für Anfänger ohne Vorkenntnisse.</p>
+                        <a href="#contact" class="btn">Details erfragen</a>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="HSK-Prüfungsvorbereitung">
+                    </div>
+                    <div class="service-content">
+                        <h3>HSK-Prüfungsvorbereitung</h3>
+                        <p>Systematische Erklärung der HSK-Prüfungspunkte, bietet模拟tests und Antworttechniken, hilft Ihnen, die Prüfung erfolgreich zu bestehen.</p>
+                        <a href="#contact" class="btn">Details erfragen</a>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80" alt="Business-Chinesisch-Kurs">
+                    </div>
+                    <div class="service-content">
+                        <h3>Business-Chinesisch-Kurs</h3>
+                        <p>Für Arbeitsanforderungen, lernen Sie Fachsprache im Geschäftsumfeld, E-Mail-Verfassen und Besprechungsausdrucksfähigkeiten.</p>
+                        <a href="#contact" class="btn">Details erfragen</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Zielgruppe -->
+    <section class="audience" id="audience">
+        <div class="container">
+            <div class="section-title">
+                <h2>Zielgruppe</h2>
+                <p>Egal aus welchem Grund Sie Chinesisch lernen, wir bieten passende Kurse</p>
+            </div>
+
+            <div class="audience-grid">
+                <div class="audience-card">
+                    <div class="audience-icon">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <h3>Anfänger ohne Vorkenntnisse</h3>
+                    <p>Möchten systematisch Chinesisch lernen</p>
+                </div>
+
+                <div class="audience-card">
+                    <div class="audience-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3>Berufstätige</h3>
+                    <p>Müssen Chinesischkenntnisse für die Arbeit verbessern</p>
+                </div>
+
+                <div class="audience-card">
+                    <div class="audience-icon">
+                        <i class="fas fa-plane"></i>
+                    </div>
+                    <h3>Reisebegeisterte</h3>
+                    <p>Planen eine Reise oder einen Aufenthalt in China</p>
+                </div>
+
+                <div class="audience-card">
+                    <div class="audience-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <h3>Studienbewerber</h3>
+                    <p>Bereiten sich auf die HSK-Prüfung für ein Studium in China vor</p>
+                </div>
+
+                <div class="audience-card">
+                    <div class="audience-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Kulturbegeisterte</h3>
+                    <p>Interessieren sich für die chinesische Kultur</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Unterrichtsmethoden -->
+    <section class="features" style="background: #f0f9ff;">
+        <div class="container">
+            <div class="section-title">
+                <h2>Unterrichtsmethoden</h2>
+                <p>Flexible Arrangements, erfüllen Ihre Lernbedürfnisse</p>
+            </div>
+
+            <div class="features-container">
+                <div class="feature-item" style="background: white;">
+                    <div class="feature-icon">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <h3>Online-Unterricht</h3>
+                    <p>Fernunterricht über Plattformen wie Zoom, Skype, flexible Zeiten, frei wählbarer Ort.</p>
+                </div>
+
+                <div class="feature-item" style="background: white;">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-friends"></i>
+                    </div>
+                    <h3>Einzelunterricht</h3>
+                    <p>Individuell angepasste Kursinhalte, Unterrichtsplan wird nach Ihrem Fortschritt und Bedarf angepasst.</p>
+                </div>
+
+                <div class="feature-item" style="background: white;">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Gruppenkurse</h3>
+                    <p>Unterricht in kleinen Gruppen von 2-4 Personen, hohe Interaktivität, geeignet für Freunde oder Kollegen zum gemeinsamen Lernen.</p>
+                </div>
+
+                <div class="feature-item" style="background: white;">
+                    <div class="feature-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Präsenzunterricht</h3>
+                    <p>Unterricht von Angesicht zu Angesicht in Zürich und Umgebung (je nach Situation).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontakt - Lehrerfoto Position 3 -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Kontakt & Probestunde</h2>
+                <p>Vereinbaren Sie gerne eine kostenlose Probestunde, erleben Sie echten Chinesischunterricht. Bitte schreiben Sie den rechten Inhalt in die E-Mail, die Sie mir senden</p>
+            </div>
+
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Kontaktinformationen</h3>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <p>Unterrichtsgebiet</p>
+                            <p>Zürich und Umgebung / Online-Unterricht</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <p>Telefonnummer</p>
+                            <p>+41 76 123 4567</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <p>E-Mail</p>
+                            <p>chinese.tutor@example.com</p>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-skype"></i></a>
+                        <a href="#"><i class="fas fa-comment-dots"></i></a>
+                    </div>
+
+                    <!-- 【Bitte fügen Sie hier Ihr professionelles Foto ein】 -->
+                    <!-- Ersetzen Sie den src des img-Tags durch Ihr Foto -->
+                    <img src="zhaopian5.jpg" alt="Lehrerin Wen Luyao"
+                         class="teacher-photo" style="margin-top: 20px; height: 250px;">
+                </div>
+
+                <div class="contact-form">
+                    <h3>Probestunde vereinbaren</h3>
+                    <form>
+                        <div class="form-group">
+                            <label for="name">Ihr Name</label>
+                            <input type="text" id="name" placeholder="Bitte geben Sie Ihren Namen ein" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">E-Mail</label>
+                            <input type="email" id="email" placeholder="Bitte geben Sie Ihre E-Mail-Adresse ein" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Telefonnummer</label>
+                            <input type="tel" id="phone" placeholder="Bitte geben Sie Ihre Telefonnummer ein">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Lernbedürfnisse</label>
+                            <textarea id="message" placeholder="Bitte beschreiben Sie kurz Ihre Lernziele und Bedürfnisse" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Termin vereinbaren</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">Chinesisch<span>Welt</span></div>
+                    <p>Wir setzen uns dafür ein, Chinesischlernenden den professionellsten und effektivsten Unterrichtsservice zu bieten, Ihnen zu helfen, Chinesisch leicht zu meistern und die chinesische Kultur tiefgehend zu verstehen.</p>
+                    <p>Sprache ist eine Brücke, lasst uns gemeinsam eine kulturelle Brücke nach China bauen!</p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Schnelllinks</h4>
+                    <ul>
+                        <li><a href="#features">Unterrichtsmerkmale</a></li>
+                        <li><a href="#services">Kursangebote</a></li>
+                        <li><a href="#audience">Zielgruppe</a></li>
+                        <li><a href="#contact">Kontakt & Probestunde</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-newsletter">
+                    <h4>Lerninformationen</h4>
+                    <p>Abonn
